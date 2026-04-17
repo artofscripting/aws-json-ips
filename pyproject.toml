@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aws-json-ips"
+version = "0.1.0"
+description = "Resolve AWS IP CIDR ranges from the authoritative published JSON source"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "GetAWSIPs" }
+]
+dependencies = [
+  "flask>=3.0.0"
+]
+keywords = ["aws", "json", "ip", "cidr", "network"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
